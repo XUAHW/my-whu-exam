@@ -1340,7 +1340,7 @@ const LandingPage = ({ onEnter }) => (
 
         <a 
 
-          href="https://github.com/your-username/your-repo" 
+          href="https://github.com/XUAHW/WHU-CS-KaoYan-Machine-Test/" 
 
           target="_blank" 
 
